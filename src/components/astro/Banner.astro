@@ -1,0 +1,38 @@
+---
+// src/components/astro/Banner.astro
+---
+<div class="bg-black text-[#FDCCE0] border-b-4 border-black py-2 overflow-hidden flex whitespace-nowrap">
+  {/* CSS para la animación en loop continuo */}
+  <style>
+    @keyframes marquee {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: 200%;
+      animation: marquee 30s linear infinite;
+    }
+  </style>
+
+  <div class="animate-marquee font-bold uppercase tracking-widest text-sm">
+    <span class="mx-4">🔥 RESERVA TUS PRODUCTOS CON $8.000 PESOS 🔥</span>
+    <span class="mx-4">✨ ENVÍOS A TODO EL PAÍS ✨</span>
+    <span class="mx-4">💎 CALIDAD PREMIUM 💎</span>
+    <span class="mx-4">🔥 RESERVA TUS PRODUCTOS CON $8.000 PESOS 🔥</span>
+    <span class="mx-4">✨ ENVÍOS A TODO EL PAÍS ✨</span>
+    <span class="mx-4">💎 CALIDAD PREMIUM 💎</span>
+    <span class="mx-4">🔥 RESERVA TUS PRODUCTOS CON $8.000 PESOS 🔥</span>
+    <span class="mx-4">✨ ENVÍOS A TODO EL PAÍS ✨</span>
+    <span class="mx-4">💎 CALIDAD PREMIUM 💎</span>
+    <span class="mx-4">🔥 RESERVA TUS PRODUCTOS CON $8.000 PESOS 🔥</span>
+    <span class="mx-4">✨ ENVÍOS A TODO EL PAÍS ✨</span>
+    <span class="mx-4">💎 CALIDAD PREMIUM 💎</span>
+    <span class="mx-4">🔥 RESERVA TUS PRODUCTOS CON $8.000 PESOS 🔥</span>
+    <span class="mx-4">✨ ENVÍOS A TODO EL PAÍS ✨</span>
+    <span class="mx-4">💎 CALIDAD PREMIUM 💎</span>
+    <span class="mx-4">🔥 RESERVA TUS PRODUCTOS CON $8.000 PESOS 🔥</span>
+    <span class="mx-4">✨ ENVÍOS A TODO EL PAÍS ✨</span>
+    <span class="mx-4">💎 CALIDAD PREMIUM 💎</span>
+  </div>
+</div>

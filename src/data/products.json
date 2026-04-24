@@ -1,0 +1,328 @@
+[
+  {
+    "id": "kazy_1",
+    "sku": "HB-KAZY-001",
+    "name": "Art. Kazy",
+    "category": "Mini Bags",
+    "price": 25000,
+    "material": "Ecocuero Texturizado",
+    "dimensions": "20cm x 14cm x 6cm",
+    "colors": [
+      { "name": "Negro", "hex": "#111111" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "El equilibrio perfecto entre lo clásico y lo rebelde. La Art. Kazy es tu aliada infalible para outfits de alto impacto.",
+    "features": ["Herrajes de acero inoxidable", "Correa ajustable reforzada", "Forro interno premium"],
+    "stock": true,
+    "isFeatured": false,
+    "note": null
+  },
+  {
+    "id": "rocky_1",
+    "sku": "HB-ROCKY-002",
+    "name": "Mini Rocky",
+    "category": "Mini Bags",
+    "price": 25000,
+    "material": "Cuero Sintético Grueso",
+    "dimensions": "18cm x 12cm x 7cm",
+    "colors": [
+      { "name": "Negro", "hex": "#111111" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "Actitud rockera en tamaño mini. Detalles metálicos que capturan todas las miradas vayas donde vayas.",
+    "features": ["Apliques metálicos frontales", "Cierre de seguridad grueso"],
+    "stock": true,
+    "isFeatured": true,
+    "note": null
+  },
+  {
+    "id": "charol_1",
+    "sku": "HB-CHAROL-003",
+    "name": "Mini Charol",
+    "category": "Mini Bags",
+    "price": 20000,
+    "material": "Ecocuero Charolado Brillante",
+    "dimensions": "22cm x 13cm x 5cm",
+    "colors": [
+      { "name": "Negro Charol", "hex": "#0a0a0a" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "Brillo extremo para tus salidas nocturnas. Un statement piece que eleva cualquier look monocromático.",
+    "features": ["Acabado ultra brillante", "Correa delgada elegante", "Cierre imantado"],
+    "stock": true,
+    "isFeatured": false,
+    "note": null
+  },
+  {
+    "id": "lissa_1",
+    "sku": "HB-LISSA-004",
+    "name": "Art. Lissa",
+    "category": "Bags",
+    "price": 24000,
+    "material": "Ecocuero PU Suave",
+    "dimensions": "25cm x 16cm x 8cm",
+    "colors": [
+      { "name": "Negro", "hex": "#111111" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "Minimalismo en su máxima expresión. Líneas limpias y capacidad ideal para tu día a día.",
+    "features": ["Diseño estructurado", "Doble bolsillo interno", "Correa ancha cómoda"],
+    "stock": true,
+    "isFeatured": false,
+    "note": null
+  },
+  {
+    "id": "lucky_1",
+    "sku": "HB-LUCKY-005",
+    "name": "Art. Lucky",
+    "category": "Mini Bags",
+    "price": 23000,
+    "material": "Cuero Sintético Liso",
+    "dimensions": "21cm x 15cm x 7cm",
+    "colors": [
+      { "name": "Negro", "hex": "#111111" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "Doble personalidad. Cámbiale la correa según tu mood del día y ten dos carteras en una.",
+    "features": ["Doble argolla lateral", "Costuras reforzadas al tono"],
+    "stock": true,
+    "isFeatured": true,
+    "note": "Incluye dos correas desmontables"
+  },
+  {
+    "id": "luna_1",
+    "sku": "HB-LUNA-006",
+    "name": "Art. Luna",
+    "category": "Bags",
+    "price": 20000,
+    "material": "Ecocuero Semimate",
+    "dimensions": "23cm x 14cm x 6cm",
+    "colors": [
+      { "name": "Negro", "hex": "#111111" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "Una silueta curva que enamora. La Art. Luna se adapta al cuerpo brindando confort y estilo urbano.",
+    "features": ["Silueta medialuna", "Cremallera superior suave"],
+    "stock": true,
+    "isFeatured": false,
+    "note": null
+  },
+  {
+    "id": "chloe_1",
+    "sku": "HB-CHLOE-007",
+    "name": "Art. Chloe",
+    "category": "Bags",
+    "price": 22000,
+    "material": "Ecocuero Premium",
+    "dimensions": "24cm x 15cm x 8cm",
+    "colors": [
+      { "name": "Beige Claro", "hex": "#E6DBCB" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "Luminosidad y organización. Su tono claro resalta cualquier outfit y su doble cierre te mantiene organizada.",
+    "features": ["Doble compartimento principal", "Interior forrado en tela estampada"],
+    "stock": true,
+    "isFeatured": false,
+    "note": "Con doble cierre"
+  },
+  {
+    "id": "pocket_1",
+    "sku": "HB-POCK-008",
+    "name": "Art. Pocket",
+    "category": "Accesorios",
+    "price": 12000,
+    "material": "Lona y Textil Sintético",
+    "dimensions": "15cm x 10cm x 4cm",
+    "colors": [
+      { "name": "Verde Grisáceo", "hex": "#8A9A92" },
+      { "name": "Jean", "hex": "#5B7C99" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "Práctica y ultra portátil. Ideal para llevar solo lo indispensable: celular, llaves y tarjetas.",
+    "features": ["Bolsillo frontal de rápido acceso", "Tela resistente al roce"],
+    "stock": true,
+    "isFeatured": false,
+    "note": null
+  },
+  {
+    "id": "polly_1",
+    "sku": "HB-POLLY-009",
+    "name": "Art. Polly",
+    "category": "Mini Bags",
+    "price": 22000,
+    "material": "Ecocuero Liso",
+    "dimensions": "20cm x 13cm x 6cm",
+    "colors": [
+      { "name": "Rojo", "hex": "#CC0000" },
+      { "name": "Negro", "hex": "#111111" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "Una inyección de color puro a tu guardarropa. Diseño compacto con muchísima personalidad.",
+    "features": ["Herrajes dorados", "Base estructurada"],
+    "stock": true,
+    "isFeatured": false,
+    "note": null
+  },
+  {
+    "id": "crocky_1",
+    "sku": "HB-CROC-010",
+    "name": "Minni Crocky",
+    "category": "Mini Bags",
+    "price": 25000,
+    "material": "Ecocuero efecto Cocodrilo",
+    "dimensions": "19cm x 14cm x 7cm",
+    "colors": [
+      { "name": "Rojo Obscuro", "hex": "#6B1B1B" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "Textura audaz y color profundo. La Crocky es la definición de lujo accesible y vanguardia.",
+    "features": ["Textura relieve animal print", "Correa con detalle de cadena"],
+    "stock": true,
+    "isFeatured": true,
+    "note": null
+  },
+  {
+    "id": "olivia_1",
+    "sku": "HB-OLIV-011",
+    "name": "Art. Olivia",
+    "category": "Bags",
+    "price": 19000,
+    "material": "Ecocuero Mate",
+    "dimensions": "26cm x 16cm x 7cm",
+    "colors": [
+      { "name": "Negro Mate", "hex": "#2A2A2A" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "Sutileza y elegancia discreta. El acabado mate le da un aire contemporáneo y sofisticado inigualable.",
+    "features": ["Tratamiento anti-rayaduras", "Solapa con broche oculto"],
+    "stock": true,
+    "isFeatured": false,
+    "note": null
+  },
+  {
+    "id": "diana_1",
+    "sku": "HB-DIANA-012",
+    "name": "Art. Diana",
+    "category": "Tote Bags",
+    "price": 28000,
+    "material": "Ecocuero Texturizado",
+    "dimensions": "32cm x 24cm x 12cm",
+    "colors": [
+      { "name": "Chocolate", "hex": "#4A2511" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "Para quienes necesitan llevar de todo sin perder el glamour. Un tono cálido y un tamaño súper funcional.",
+    "features": ["Capacidad para tablet o cuadernos", "Doble asa de hombro", "Base rígida con tachas de apoyo"],
+    "stock": true,
+    "isFeatured": false,
+    "note": null
+  },
+  {
+    "id": "romina_1",
+    "sku": "HB-ROMI-013",
+    "name": "Bolso Romina",
+    "category": "Tote Bags",
+    "price": 28000,
+    "material": "Cuero Sintético Engrosado",
+    "dimensions": "34cm x 26cm x 14cm",
+    "colors": [
+      { "name": "Borgoña", "hex": "#6C1E2F" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "El rey de la organización. Ideal para la facultad, el trabajo o un fin de semana a puro estilo.",
+    "features": ["4 compartimentos independientes", "Cierres metálicos pesados", "Bolsillo anti-robo trasero"],
+    "stock": true,
+    "isFeatured": true,
+    "note": "Incluye 2 correas y 4 compartimentos"
+  },
+  {
+    "id": "tara_1",
+    "sku": "HB-TARA-014",
+    "name": "Mini Tara",
+    "category": "Mini Bags",
+    "price": 24000,
+    "material": "Ecocuero Suave",
+    "dimensions": "20cm x 12cm x 6cm",
+    "colors": [
+      { "name": "Bordo", "hex": "#800000" },
+      { "name": "Negro", "hex": "#111111" },
+      { "name": "Chocolate", "hex": "#4A2511" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "Versatilidad cromática. La Mini Tara viene en los tonos de temporada más buscados. Elegí tu favorita.",
+    "features": ["Formato baguette", "Cierre corrido superior"],
+    "stock": true,
+    "isFeatured": false,
+    "note": null
+  },
+  {
+    "id": "lia_1",
+    "sku": "HB-LIA-015",
+    "name": "Art. Lía",
+    "category": "Bags",
+    "price": 22000,
+    "material": "Ecocuero Liso",
+    "dimensions": "23cm x 15cm x 7cm",
+    "colors": [
+      { "name": "Gris", "hex": "#808080" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "El nuevo neutro. Un tono gris sofisticado que combina con todo tu armario sin esfuerzo.",
+    "features": ["Correa ajustable plana", "Detalle de pespuntes a la vista"],
+    "stock": true,
+    "isFeatured": false,
+    "note": null
+  },
+  {
+    "id": "kira_1",
+    "sku": "HB-KIRA-016",
+    "name": "Art. Kira",
+    "category": "Mini Bags",
+    "price": 25000,
+    "material": "Pelo Sintético Texturizado",
+    "dimensions": "21cm x 14cm x 6cm",
+    "colors": [
+      { "name": "Animal Print", "hex": "#CFA052" }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=800&auto=format&fit=crop&q=80"
+    ],
+    "description": "Saca tu lado salvaje. El estampado animal print de la Kira transforma un outfit básico en uno inolvidable.",
+    "features": ["Textura suave al tacto", "Correa de cadena negra"],
+    "stock": true,
+    "isFeatured": true,
+    "note": null
+  }
+]

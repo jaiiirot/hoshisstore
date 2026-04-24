@@ -1,0 +1,22 @@
+---
+import Banner from "./Banner.astro";
+
+// src/components/astro/Header.astro
+---
+<header class="fixed z-51">
+    <Banner/>
+  <nav class="fixed top-10 left-4 right-4 z-50 glass-panel rounded-2xl flex items-center justify-between px-6 py-4">
+    <a href="/" class="font-serif italic text-3xl font-black tracking-tighter text-black hover:scale-105 transition-transform">
+        Hoshi<span class="text-white drop-shadow-[1px_1px_0_#000]">store</span>
+    </a>
+    
+    <nav class="hidden md:flex gap-6 items-center">
+        <a href="#catalog" class="font-bold uppercase text-sm tracking-widest hover:-translate-y-1 transition-transform">Catálogo</a>
+        <a href="#como-comprar" class="font-bold uppercase text-sm tracking-widest hover:-translate-y-1 transition-transform">Info</a>
+    </nav>
+    
+    <a href="https://www.instagram.com/hoshi_.sstore/" target="_blank" class="bg-[#FDCCE0] border-2 border-black p-2 rounded-full hover:bg-black hover:text-[#FDCCE0] transition-colors shadow-[2px_2px_0_0_#000]">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+    </a>
+</nav>
+</header>
